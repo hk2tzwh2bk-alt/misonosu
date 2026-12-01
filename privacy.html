@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>プライバシーポリシー｜ミソサザイの巣</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700;800&family=Noto+Serif+JP:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#0e1317">
+<meta name="apple-mobile-web-app-title" content="ミソサザイの巣">
+<meta name="description" content="サイト「ミソサザイの巣」のプライバシーポリシー（個人情報・Cookie・広告・アクセス解析の取り扱いについて）。">
+<meta name="robots" content="noindex">
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="index.html">ミソサザイの巣</a>
+    <button class="nav-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="navmenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="nav-menu" id="navmenu" hidden>
+    <div class="nav-inner nav-menu-inner">
+      <a href="index.html">ホーム</a>
+      <a href="about.html">運営者情報</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="contact.html">お問い合わせ</a>
+    </div>
+  </nav>
+</header>
+
+<main class="page">
+  <h1 class="pagetitle">プライバシーポリシー</h1>
+  <p class="pagelead">PRIVACY POLICY</p>
+
+  <section class="doc">
+    <p>「ミソサザイの巣」（以下、当サイト）は、訪問者のプライバシーを尊重し、その保護に努めます。本ポリシーは、当サイトにおける情報の取り扱いについて定めるものです。</p>
+
+    <h2>個人情報の取得と利用目的</h2>
+    <p>当サイトでは、お問い合わせの際に、お名前やメールアドレス等の情報をご入力いただく場合があります。取得した情報は、お問い合わせへの対応の目的にのみ利用し、ご本人の同意なく第三者へ提供することはありません。</p>
+
+    <h2>広告について</h2>
+    <p>当サイトは、Google をはじめとする第三者配信事業者による広告（Google AdSense 等）を掲載する場合があります。これらの広告配信事業者は、ユーザーの興味に応じた広告を表示するために、Cookie を使用することがあります。</p>
+    <p>Cookie を無効にする方法や、パーソナライズ広告の設定については、<a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google の広告に関するポリシー</a>をご確認ください。</p>
+
+    <h2>アクセス解析ツールについて</h2>
+    <p>当サイトでは、サイトの利用状況を把握するために、Google アナリティクス等のアクセス解析ツールを利用する場合があります。これらのツールは Cookie を使用して情報を収集しますが、収集される情報に個人を特定するものは含まれません。</p>
+
+    <h2>アフィリエイトプログラムについて</h2>
+    <p>当サイトは、各種アフィリエイトプログラムに参加し、商品・サービスを紹介する場合があります。これに伴い、成果の計測のために Cookie が利用されることがあります。</p>
+
+    <h2>免責事項</h2>
+    <p>当サイトに掲載する物語は、すべて創作（フィクション）です。掲載内容の正確性・完全性を保証するものではなく、当サイトの利用によって生じたいかなる損害についても、責任を負いかねます。また、当サイトからリンクした外部サイトの内容についても、責任を負いません。</p>
+
+    <h2>著作権について</h2>
+    <p>当サイトに掲載する文章・画像等の著作権は、運営者または正当な権利者に帰属します。無断での転載・複製・二次利用はご遠慮ください。</p>
+
+    <h2>プライバシーポリシーの変更について</h2>
+    <p>本ポリシーの内容は、必要に応じて予告なく変更することがあります。変更後の内容は、当サイトに掲載した時点から効力を生じるものとします。</p>
+
+    <p class="small">制定日：2026年7月11日</p>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <p class="foot-note">当サイトに掲載する物語は、すべて創作（フィクション）です。作中の地名・人物・団体・出来事は、実在のいかなるものとも関係ありません。</p>
+  <nav class="foot-links"><a href="about.html">運営者情報</a>　／　<a href="privacy.html">プライバシーポリシー</a>　／　<a href="contact.html">お問い合わせ</a></nav>
+  <p class="foot-copy">© 2026 ミソサザイの巣</p>
+</footer>
+
+<script>
+  (function(){
+    var t = document.querySelector('.nav-toggle');
+    var m = document.getElementById('navmenu');
+    if(!t || !m) return;
+    t.addEventListener('click', function(){
+      var open = t.getAttribute('aria-expanded') === 'true';
+      t.setAttribute('aria-expanded', String(!open));
+      m.hidden = open;
+    });
+  })();
+</script>
+
+</body>
+</html>

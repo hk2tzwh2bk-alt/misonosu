@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>運営者情報｜ミソサザイの巣</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700;800&family=Noto+Serif+JP:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#0e1317">
+<meta name="apple-mobile-web-app-title" content="ミソサザイの巣">
+<meta name="description" content="オカルト創作記事を掲載するサイト「ミソサザイの巣」の運営者情報です。">
+<meta name="robots" content="noindex">
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="index.html">ミソサザイの巣</a>
+    <button class="nav-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="navmenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="nav-menu" id="navmenu" hidden>
+    <div class="nav-inner nav-menu-inner">
+      <a href="index.html">ホーム</a>
+      <a href="about.html">運営者情報</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="contact.html">お問い合わせ</a>
+    </div>
+  </nav>
+</header>
+
+<main class="page">
+  <h1 class="pagetitle">運営者情報</h1>
+  <p class="pagelead">ABOUT</p>
+
+  <section class="doc">
+    <p>「ミソサザイの巣」は、実話系まとめの体裁で綴る、オカルト創作記事を掲載する個人サイトです。</p>
+    <p>当サイトに掲載する物語は、すべて創作（フィクション）です。作中の地名・人物・団体・出来事は、実在のいかなるものとも関係ありません。</p>
+
+    <dl class="info-list">
+      <dt>サイト名</dt>
+      <dd>ミソサザイの巣</dd>
+      <dt>運営者</dt>
+      <dd>ヤマグチハル</dd>
+      <dt>内容</dt>
+      <dd>オカルト創作記事の掲載</dd>
+      <dt>お問い合わせ</dt>
+      <dd><a href="contact.html">お問い合わせフォーム</a>よりご連絡ください。</dd>
+    </dl>
+
+    <h2>広告・アフィリエイトについて</h2>
+    <p>当サイトは、第三者配信の広告サービス（Google AdSense 等）およびアフィリエイトプログラムを利用しています。これらの広告配信や情報の取り扱いについては、<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <p class="foot-note">当サイトに掲載する物語は、すべて創作（フィクション）です。作中の地名・人物・団体・出来事は、実在のいかなるものとも関係ありません。</p>
+  <nav class="foot-links"><a href="about.html">運営者情報</a>　／　<a href="privacy.html">プライバシーポリシー</a>　／　<a href="contact.html">お問い合わせ</a></nav>
+  <p class="foot-copy">© 2026 ミソサザイの巣</p>
+</footer>
+
+<script>
+  (function(){
+    var t = document.querySelector('.nav-toggle');
+    var m = document.getElementById('navmenu');
+    if(!t || !m) return;
+    t.addEventListener('click', function(){
+      var open = t.getAttribute('aria-expanded') === 'true';
+      t.setAttribute('aria-expanded', String(!open));
+      m.hidden = open;
+    });
+  })();
+</script>
+
+</body>
+</html>
