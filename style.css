@@ -366,3 +366,91 @@ section{ scroll-margin-top:1rem; }
   @keyframes driftA{ from{ transform:translateX(-30px);} to{ transform:translateX(28px);} }
   @keyframes driftB{ from{ transform:translateX(26px);} to{ transform:translateX(-24px);} }
 }
+
+/* ===== 記事サイト型レイアウト（2026-12） ===== */
+:root{ --narr:#d3d4c8; --narr-dim:#9da394; --ui:'Noto Sans JP',sans-serif; }
+[hidden]{ display:none !important; }
+:focus-visible{ outline:2px solid var(--teal); outline-offset:3px; }
+.sec{ font-family:var(--ui); font-weight:700; font-size:1rem; line-height:1.5; letter-spacing:.02em; text-indent:0; color:#eef0e6; margin:0 0 1rem; padding:0 0 .55rem; border-bottom:2px solid var(--teal-dim); }
+/* 一覧：枠を外し、見出しを先頭に */
+.card{ padding:0; margin:0; border:0; border-radius:0; background:none; gap:1.2rem; }
+.card:hover{ transform:none; background:none; }
+.card:hover .card-title{ text-decoration:underline; text-decoration-color:var(--teal); text-underline-offset:.25em; text-decoration-thickness:1px; }
+.card-thumb{ border:0; border-radius:2px; }
+.card-thumb-img{ object-fit:cover; }
+.card-body{ padding:0; }
+.card-title{ font-size:1.16rem; }
+.card-excerpt{ font-size:.88rem; }
+.card-meta{ margin:.7rem 0 0; gap:.15rem .9rem; font-family:var(--ui); font-size:.8rem; line-height:1.6; color:var(--narr-dim); }
+.card-meta .date,.meta-row .date,.mins{ font-family:var(--ui); font-size:.8rem; letter-spacing:0; color:var(--narr-dim); }
+.badge{ font-family:var(--ui); font-size:.78rem; letter-spacing:0; color:#0d1216; background:#b5a878; border:0; padding:.05rem .5rem; }
+.tags{ display:flex; gap:.7rem; color:var(--teal); }
+/* 記事 */
+.meta-row{ margin-bottom:1rem; gap:.3rem .9rem; }
+.meta-row .cat{ font-family:var(--ui); font-size:.8rem; letter-spacing:0; text-indent:0; border:0; background:none; padding:0; }
+.meta-row .ep,.byline,.hero .cap,.signoff{ font-family:var(--ui); font-size:.8rem; letter-spacing:.02em; }
+h1.headline{ }
+.narration{ font-size:1.03rem; }
+.endnote,footer.foot p,.site-foot .foot-note{ font-size:.82rem; }
+.foot-links,.foot-copy{ font-family:var(--ui); font-size:.82rem; letter-spacing:0; color:var(--narr-dim); }
+.related{ margin-top:3.5rem; }
+.related .card{ padding:1rem 0; border-top:1px solid var(--hair); }
+.related .sec + .card{ border-top:0; padding-top:0; }
+.related .card-thumb{ flex-basis:11rem; }
+.related .card-excerpt,.related .tags{ display:none; }
+.related .card-title{ font-size:1.04rem; margin:0; }
+.all{ display:block; margin-top:1rem; padding:.8rem; text-align:center; font-family:var(--ui); font-size:.92rem; color:#dbeae6; text-decoration:none; border:1px solid var(--teal-dim); border-radius:3px; }
+.all:hover{ background:rgba(104,179,172,.1); }
+@media (max-width:640px){
+  .feed .card:not(:first-of-type),.related .card{ flex-direction:row; gap:.9rem; }
+  .feed .card:not(:first-of-type) .card-thumb,.related .card-thumb{ flex:0 0 7.6rem; aspect-ratio:4/3; }
+  .feed .card:not(:first-of-type) .card-title{ font-size:1rem; line-height:1.5; margin:0; }
+  .feed .card:not(:first-of-type) .card-excerpt,.feed .card:not(:first-of-type) .tags{ display:none; }
+  .feed .card:not(:first-of-type) .card-meta{ margin-top:.4rem; }
+  .feed .card:first-of-type{ flex-direction:column; gap:.9rem; margin-inline:-1.25rem; }
+  .feed .card:first-of-type .card-thumb{ border-radius:0; width:100%; }
+  .feed .card:first-of-type .card-body{ padding:0 1.25rem; }
+}
+/* PCはサイドバーつき2列 */
+.nav-inner,.site-foot{ max-width:70rem; }
+.cats{ border-bottom:1px solid var(--hair); background:#0a0f12; overflow-x:auto; }
+.cats div{ max-width:70rem; margin:auto; padding:0 .55rem; display:flex; }
+.cats a{ font-family:var(--ui); font-size:.92rem; font-weight:500; line-height:1.4; color:var(--narr); text-decoration:none; white-space:nowrap; padding:.8rem .7rem .65rem; border-bottom:3px solid transparent; }
+.cats a:hover{ color:#fff; }
+.cats a[aria-current]{ color:#fff; border-color:var(--teal); }
+.cats a:focus-visible{ outline-offset:-3px; }
+main.page:has(.feed),.wrap{ max-width:70rem; margin:auto; padding:1.8rem 1.25rem 3rem; display:grid; grid-template-columns:minmax(0,1fr) 18.5rem; gap:3rem; align-items:start; }
+.feed{ display:grid; grid-template-columns:1fr 1fr; gap:2.2rem 1.6rem; min-width:0; }
+.feed .sec{ grid-column:1/-1; margin:0 0 -.9rem; }
+.feed .card{ flex-direction:column; gap:.8rem; }
+.feed .card-thumb{ flex:none; width:100%; }
+.feed .card-title{ font-size:1.12rem; }
+.feed .card:first-of-type{ grid-column:1/-1; }
+.feed .card:first-of-type .card-title{ font-size:clamp(1.3rem,2.7vw,1.85rem); }
+.feed .card:first-of-type .card-excerpt{ font-size:.95rem; color:#b7bcae; }
+.filtered .feed .card:first-of-type{ grid-column:auto; }
+.filtered .feed .card:first-of-type .card-title{ font-size:1.12rem; }
+.side{ display:grid; gap:2.4rem; align-content:start; }
+.card.mini{ gap:.8rem; padding:.75rem 0; border-top:1px solid var(--hair); }
+.sec + .card.mini{ border-top:0; padding-top:0; }
+.card.mini .card-thumb{ flex:0 0 6.4rem; aspect-ratio:4/3; }
+.card.mini .card-title{ font-size:.92rem; line-height:1.55; margin:0; }
+.card.mini .card-excerpt,.card.mini .tags,.card.mini .date{ display:none; }
+.card.mini .card-meta{ margin-top:.25rem; }
+.wrap{ padding-top:0; }
+.col{ min-width:0; } .wrap .side{ padding-top:2.6rem; }
+.col header.art,.col .hero,.col .page{ padding-inline:0; max-width:none; }
+.col .narration{ max-width:42rem; }
+@media (max-width:900px){ main.page:has(.feed),.wrap{ grid-template-columns:minmax(0,1fr); } }
+@media (max-width:640px){
+  main.page:has(.feed),.wrap{ padding-top:0; }
+  .feed{ grid-template-columns:minmax(0,1fr); gap:1.3rem; }
+  .feed .card:not(:first-of-type){ flex-direction:row; }
+  .feed .card:not(:first-of-type) .card-title{ font-size:1rem; }
+  .feed .sec{ margin-top:1.4rem; }
+  body:not(.filtered) .feed .card:first-of-type{ order:-1; }
+  .col header.art{ padding-top:1.6rem; }
+}
+@media (max-width:900px){ .feed ~ .side{ display:none; } }
+@media (min-width:901px){ .side{ min-height:60rem; } }
+@media (max-width:900px){ .wrap .side section + section{ display:none; } } /* 「ほかの記事」と重なるため */
